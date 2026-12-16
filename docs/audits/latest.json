@@ -1,8 +1,8 @@
 {
   "content_reviewed_at": "2026-12-16",
-  "content_published_at": "2026-11-09",
-  "version": "v1.19",
-  "review_scope": "December 16 currency pass (v1.20 prepared on PR branch maintenance/ai101-audit-2026-12-16): audited all 30 root HTML pages against primary sources for Nov 9–Dec 16, 2026 (Custom GPT & Voice retirements, MedGemma 2, Gemini 4 Carbon/Neon/Hydrogen & Gemini for Healthcare, Claude Fable 5.2/Mythos 5.2, GPT-6.3 Astra & healthcare API configs, MDCalc CrossCover, Doximity PayerProof, HHS/CMS Clinical Super Intelligence Roadmap & AWV guidance, FDA–ECRI monitoring, and peer-reviewed clinical AI studies).",
+  "content_published_at": "2026-12-16",
+  "version": "v1.20",
+  "review_scope": "December 16 currency pass (v1.20, merged as PR #21): audited all 30 root HTML pages against primary sources for Nov 9–Dec 16, 2026 (Custom GPT & Voice retirements, MedGemma 2, Gemini 4 Carbon/Neon/Hydrogen & Gemini for Healthcare, Claude Fable 5.2/Mythos 5.2, GPT-6.3 Astra & healthcare API configs, MDCalc CrossCover, Doximity PayerProof, HHS/CMS Clinical Super Intelligence Roadmap & AWV guidance, FDA–ECRI monitoring, and peer-reviewed clinical AI studies).",
   "publication_policy": "Prepare future Sunday content updates as a pull request for owner review.",
   "primary_sources": [
     "https://developers.openai.com/api/docs/models",
@@ -146,9 +146,9 @@
     }
   ],
   "publication_verified": true,
-  "deployed_content_commit": "2dbc32e0e0da784b27768896999eddfe70f70ba4",
-  "deployment_receipt": "https://github.com/dochobbs/ai101/actions/runs/42619432967",
-  "publication_verified_at_utc": "2026-11-09T12:44:27+00:00",
+  "deployed_content_commit": "edcb246d4cccd415d99c324222625af34d33f4e8",
+  "deployment_receipt": "https://github.com/dochobbs/ai101/actions/runs/49862413223",
+  "publication_verified_at_utc": "2026-12-16T17:43:00+00:00",
   "latest_full_site_audit": {
     "version": "v1.16",
     "prepared_at": "2026-11-01",
@@ -161,8 +161,9 @@
   "latest_content_audit": {
     "prepared_at": "2026-12-16",
     "report": "docs/audits/2026-12-16.md",
-    "batch": "December currency pass (v1.20, pending review)",
+    "batch": "December currency pass (v1.20)",
     "additional_news_items": 8,
-    "publication_verified": false
+    "publication_verified": true,
+    "merged_pr": "https://github.com/dochobbs/ai101/pull/21"
   }
 }
