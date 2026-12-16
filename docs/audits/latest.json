@@ -1,8 +1,8 @@
 {
-  "content_reviewed_at": "2026-11-08",
+  "content_reviewed_at": "2026-12-16",
   "content_published_at": "2026-11-09",
   "version": "v1.19",
-  "review_scope": "November 8 currency pass: four research agents read every content page for statements that were true when written but are no longer current, then four agents fixed them from primary sources they re-read (vendor docs and pricing, regulator pages, court dockets, papers). Unconfirmed items were left off. Builds on the November 7 correctness audit (docs/audits/2026-11-07-content-audit.md). Not blanket clinical, legal, privacy or accessibility certification.",
+  "review_scope": "December 16 currency pass (v1.20 prepared on PR branch maintenance/ai101-audit-2026-12-16): audited all 30 root HTML pages against primary sources for Nov 9–Dec 16, 2026 (Custom GPT & Voice retirements, MedGemma 2, Gemini 4 Carbon/Neon/Hydrogen & Gemini for Healthcare, Claude Fable 5.2/Mythos 5.2, GPT-6.3 Astra & healthcare API configs, MDCalc CrossCover, Doximity PayerProof, HHS/CMS Clinical Super Intelligence Roadmap & AWV guidance, FDA–ECRI monitoring, and peer-reviewed clinical AI studies).",
   "publication_policy": "Prepare future Sunday content updates as a pull request for owner review.",
   "primary_sources": [
     "https://developers.openai.com/api/docs/models",
@@ -159,11 +159,10 @@
     "deployment_verification": "docs/audits/assets/2026-11-01/deployment-v1.16.json"
   },
   "latest_content_audit": {
-    "prepared_at": "2026-11-08",
-    "report": "docs/audits/2026-11-07-content-audit.md",
-    "batch": "currency pass (v1.19)",
-    "additional_news_items": 4,
-    "publication_verified": true,
-    "merged_pr": "https://github.com/dochobbs/ai101/pull/20"
+    "prepared_at": "2026-12-16",
+    "report": "docs/audits/2026-12-16.md",
+    "batch": "December currency pass (v1.20, pending review)",
+    "additional_news_items": 8,
+    "publication_verified": false
   }
 }

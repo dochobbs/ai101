@@ -171,13 +171,17 @@
 
       <p>
         Google&rsquo;s MedGemma family is a set of open medical developer checkpoints, not a
-        clinically validated finished application. The May 2025 release was followed by
-        <strong>MedGemma 1.5 4B on January 13, 2026</strong>, with expanded support for
-        volumetric CT/MRI, whole-slide pathology, longitudinal imaging, and medical-document
-        understanding. Google also provides MedASR for medical dictation. Match the checkpoint
+        clinically validated finished application. Following the May 2025 release and
+        <strong>MedGemma 1.5 4B</strong> (January 13, 2026), Google Research released
+        <strong>MedGemma 2 on December 3, 2026</strong>, built on Gemma 4. MedGemma 2 adds
+        native medical tool calling and local guideline grounding (RAG) across two checkpoints:
+        an <strong>E4B</strong> edge/mobile variant (~4&ndash;5&nbsp;GB active RAM) and a
+        <strong>26B Mixture-of-Experts (MoE)</strong> variant for on-premises servers and
+        private clouds. Google also provides MedASR for medical dictation. Match the checkpoint
         and evaluation to your task instead of inferring clinical readiness from a family name.
+        <a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener">[MedGemma 2 release]</a>
         <a href="https://developers.google.com/health-ai-developer-foundations/medgemma/model-card" target="_blank" rel="noopener">[Model card]</a>
-        <a href="https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/" target="_blank" rel="noopener">[Release]</a>
+        <a href="https://huggingface.co/collections/google/medgemma-release" target="_blank" rel="noopener">[Hugging Face]</a>
       </p>
 
       <div class="table-responsive">
@@ -192,19 +196,31 @@
           </thead>
           <tbody>
             <tr>
+              <td><strong>MedGemma 2 E4B</strong> (Dec 2026)</td>
+              <td>~4B (edge/mobile)</td>
+              <td>Text + Images + Tool Calling</td>
+              <td>Gemma 4 base; radiology, derm, ophthalmology, pathology, local guideline RAG</td>
+            </tr>
+            <tr>
+              <td><strong>MedGemma 2 26B MoE</strong> (Dec 2026)</td>
+              <td>26B MoE (server/private cloud)</td>
+              <td>Text + Images + EHR + Tool Calling</td>
+              <td>Gemma 4 base; multimodal imaging, EHR synthesis, local guideline grounding</td>
+            </tr>
+            <tr>
               <td>MedGemma 1.5 4B Multimodal</td>
               <td>4 billion</td>
               <td>Text + Images</td>
               <td>Radiology, dermatology, ophthalmology, histopathology</td>
             </tr>
             <tr>
-              <td>MedGemma 27B Text</td>
+              <td>MedGemma 27B Text (v1)</td>
               <td>27 billion</td>
               <td>Text only</td>
               <td>Medical literature, clinical text</td>
             </tr>
             <tr>
-              <td>MedGemma 27B Multimodal</td>
+              <td>MedGemma 27B Multimodal (v1)</td>
               <td>27 billion</td>
               <td>Text + Images + EHR</td>
               <td>All above plus FHIR-based EHR data</td>
@@ -241,7 +257,7 @@
         <li><strong>MedGemma 27B:</strong> Requires substantial hardware—64GB+ RAM or professional GPUs with 24GB+ VRAM</li>
       </ul>
 
-      <p><strong>Access:</strong> Available on Hugging Face. For MedGemma 1.5, use <a href="https://huggingface.co/google/medgemma-1.5-4b-it" target="_blank" rel="noopener"><code>google/medgemma-1.5-4b-it</code></a> (1.5 comes only as a 4B model); <code>google/medgemma-4b-it</code> is the original 4B release, and the 27B variants remain on MedGemma 1. Requires agreeing to Google's terms of use.</p>
+      <p><strong>Access:</strong> Available on <a href="https://huggingface.co/collections/google/medgemma-release" target="_blank" rel="noopener">Hugging Face</a> and Google Cloud Model Garden (under Health AI Developer Foundations terms). Start with the <strong>MedGemma 2</strong> checkpoints (E4B or 26B MoE, December 2026); earlier releases remain available as <code>google/medgemma-1.5-4b-it</code> and <code>google/medgemma-4b-it</code>.</p>
 
       <h3>Meditron</h3>
 
@@ -335,9 +351,9 @@
       </div>
 
       <div class="callout callout-info">
-        <div class="callout-title">June 2026 Update: No MedGemma 2 &mdash; the Open-Weight Action Is Elsewhere</div>
+        <div class="callout-title">December 2026 Update: MedGemma 2 Arrived &mdash; and Open-Weight Frontier Models Kept Moving</div>
         <p>
-        The original 2025 family is no longer the whole story: MedGemma 1.5 4B shipped in January 2026. Its model card still requires use-case-specific validation and does not establish safe autonomous clinical use. The historical benchmark figures above refer to the original variants; they are not an evaluation of a deployed local application.
+        An earlier June 2026 note here observed that MedGemma 2 had not yet shipped. <strong>MedGemma 2 arrived on December 3, 2026</strong> (E4B and 26B MoE, built on Gemma 4, with native medical tool calling and local guideline grounding). Its model card still requires use-case-specific validation and does not establish safe autonomous clinical use. The MedQA benchmark figures above refer to the original v1 variants; they are not an evaluation of a deployed local application.
       </p>
         <p>
           The open-weight headline came from China. <strong>GLM-5.2</strong> (Zhipu AI,
@@ -1150,7 +1166,7 @@ ollama run phi4-mini "What are the most common causes of pediatric fever?"</code
       <div>
         <strong>AI 101</strong> · A Self-Paced Guide to AI in Medicine
       </div>
-      <div><a href="updates.html">v1.19 · 2026</a></div>
+      <div><a href="updates.html">v1.20 · 2026</a></div>
     </div>
   </footer>
 

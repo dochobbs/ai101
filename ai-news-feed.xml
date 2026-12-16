@@ -9,6 +9,67 @@
     <atom:link href="https://ai101.health/ai-news-feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>OpenAI Retires Consumer Custom GPTs and Older Voice Modes</title>
+      <link>https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq</link>
+      <description>On December 11, 2026, OpenAI retired standard Custom GPTs across consumer ChatGPT plans (Free, Plus, and Pro; eligible Enterprise, Edu, and FedRAMP workspaces with approved deferrals have until February 11, 2027). Instructions and uploaded reference files can migrate into ChatGPT Projects or plugins, but custom API actions, model settings, and sharing permissions do not carry over automatically. On the same date, OpenAI phased out the older Standard and Advanced Voice modes in favor of its Live voice experience. If you shared a clinical workflow GPT with colleagues or trainees, rebuild it in Projects or a plugin and re-check sharing permissions.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq</guid>
+    </item>
+
+    <item>
+      <title>Doximity Adds PayerProof Prior-Authorization Checking to Doximity Scribe</title>
+      <link>https://www.doximity.com/clinicians/scribe</link>
+      <description>Doximity launched PayerProof™, a free feature inside Doximity Scribe that cross-checks drafted clinical notes against published prior-authorization coverage policies for nine major U.S. insurers and benefit managers (including UnitedHealth, Aetna, Cigna, Humana, BCBS, and Medicare/Advantage). Suggested edits link back to insurer policy text while leaving clinical care decisions with the physician. The launch reflects a broader shift across ambient scribes from basic note drafting toward coding and prior-authorization workflows; as with any automated documentation prompt, verify that every added element accurately reflects what actually happened in the encounter.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://www.doximity.com/clinicians/scribe</guid>
+    </item>
+
+    <item>
+      <title>Clinicians Rarely Noticed When a Heart-Sound AI Quietly Degraded to 0% Accuracy (npj Digital Medicine)</title>
+      <link>https://doi.org/10.1038/s41746-026-03410-x</link>
+      <description>In a randomized laboratory study published in npj Digital Medicine (Schlicker et al.), 48 clinicians and final-year medical students evaluated 40 recorded heart sounds assisted by an AI labeled 96% accurate whose actual accuracy stepped down from 90% to 60%, 50%, and finally 0%. Clinician diagnostic accuracy fell from 81% to 58%—below unaided performance—and only 6 of 48 noticed on their own that the AI had degraded. Requiring participants to commit to an independent judgment before seeing the AI output did not protect against the drop. This was a small lab study without live patients, so it is a signal rather than proof, but it reinforces a central lesson: “human in the loop” is not a safety net on its own without ongoing performance monitoring.</description>
+      <guid>https://doi.org/10.1038/s41746-026-03410-x</guid>
+    </item>
+
+    <item>
+      <title>Google Releases MedGemma 2: Open Health Models With Tool Calling and Local Grounding</title>
+      <link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link>
+      <description>Google Research released MedGemma 2, built on Gemma 4, in two open-weight checkpoints: an E4B multimodal model sized for edge and mobile devices (~4–5 GB active RAM) and a 26B Mixture-of-Experts (MoE) model for hospital servers and private clouds. MedGemma 2 adds native medical tool calling and local guideline grounding (RAG) for EHR parsing and multimodal imaging. Like earlier MedGemma releases, these are developer checkpoints under Health AI Developer Foundations terms, not clinically validated standalone applications.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</guid>
+    </item>
+
+    <item>
+      <title>CMS Clarifies Where AI Can—and Cannot—Assist in Medicare Annual Wellness Visits</title>
+      <link>https://www.cms.gov/initiatives/health-technology-ecosystem/overview</link>
+      <description>Following the 2027 Medicare Physician Fee Schedule final rule, CMS issued clinician guidance defining boundaries for AI (which HHS/CMS now calls “Super Intelligence”) during Medicare Annual Wellness Visits. AI tools may assist with preparatory work—administering Health Risk Assessments, extracting medical and family history from the EHR, reconciling medications, running clinician-selected screening questionnaires, and drafting personalized prevention plans—under licensed clinician oversight. AI is explicitly barred from conducting routine physical measurements (such as blood pressure or weight) or cognitive assessments.</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:ai101:news:2bcd28c73efebe2266e4</guid>
+    </item>
+
+    <item>
+      <title>HHS and CMS Release “A Clinical Super Intelligence Roadmap”</title>
+      <link>https://www.cms.gov/initiatives/health-technology-ecosystem/overview</link>
+      <description>HHS and CMS published a federal framework outlining four pillars for clinical AI: staged lifecycle oversight with a “better than today” benchmark, interoperable data rails through the Health Tech Ecosystem, predictable national regulatory rules aimed at reducing conflicting state-by-state requirements, and outcomes-based payment models through Medicare, Medicaid, and CMMI. Separately, in December 2026 the FDA contracted with ECRI to monitor real-world performance and safety of deployed AI devices in hospital settings. The roadmap signals federal direction rather than binding law; state statutes such as Rhode Island’s and California’s still govern practices today.</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">urn:ai101:news:875c6c53d36b84441a22</guid>
+    </item>
+
+    <item>
+      <title>MDCalc Launches CrossCover, Pairing Deterministic Calculators With Clinical AI Verification</title>
+      <link>https://www.crosscover.ai/</link>
+      <description>MDCalc launched CrossCover in early access for clinicians, combining a PHI filter before queries leave, clinical knowledge partners (AMBOSS and Vera Health), MDCalc’s deterministic clinical calculators for scores and dosing math, and an independent CrossCheck layer that verifies claims against primary evidence. Rather than training another standalone medical chatbot, the architecture routes probabilistic synthesis and deterministic math to separate components. Real-world performance across clinical specialties remains to be measured in live practice.</description>
+      <guid>https://www.crosscover.ai/</guid>
+    </item>
+
+    <item>
+      <title>“Context Is Built, Not Given”: Context Readiness as a Next Clinical AI Benchmark (The Lancet Digital Health)</title>
+      <link>https://doi.org/10.1016/j.landig.2026.101124</link>
+      <description>In The Lancet Digital Health, Taro Shimizu and Ethan Goh argue that evaluating clinical AI solely on diagnostic accuracy in static vignettes misses a larger determinant of safety: whether the system recognizes missing, outdated, contradictory, or unverified clinical context before answering. They propose “context readiness”—can an AI ask for what is missing, check the right source, or refrain from answering until the context is safe—as a core target for future clinical AI benchmarks and EHR integrations.</description>
+      <guid>https://doi.org/10.1016/j.landig.2026.101124</guid>
+    </item>
+
+    <item>
       <title>athenahealth Lets Patients Connect Their Chart, Including Visit Notes, to Claude</title>
       <link>https://www.athenahealth.com/about/press-releases/patients-connect-health-records</link>
       <description>athenahealth launched an athenaPatient connector for Claude, listed as a beta in Anthropic’s connector directory and available to US Claude Pro and Max subscribers. A patient signs in with their athenahealth portal credentials and chooses what to share. The connector can read allergies, conditions, medications, lab results, diagnostic reports, vitals, vaccinations, procedures, care plans, encounters, and encounter notes. Claude is the first assistant athenahealth has connected, and the company says it will limit access to assistants that don’t train on patient information. This is the patient’s own consumer account, not a covered-entity tool with a BAA. If your practice runs athenaOne, expect patients to arrive having had an AI read your notes and labs. Write notes you would be comfortable having explained back to the patient, and decide how your team will handle the follow-up messages.</description>
