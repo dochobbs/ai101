@@ -972,10 +972,11 @@ code.inline { white-space:pre-wrap; overflow-wrap:anywhere; }
     <div class="codeblock"><pre>gh auth status</pre><button class="copy-btn">Copy</button></div>
     <p>You want a line with a checkmark saying <em>Logged in to github.com account</em> followed by your username. If you see that, the courier knows where to go.</p>
 
-    <p><strong>One last thing: sign your work.</strong> Every journal entry you make gets your name on it, so git needs to know your name. Run these two lines, with your own name and the email address on your GitHub account:</p>
+    <p><strong>One last thing: sign your work.</strong> Every journal entry you make gets your name on it, so git needs to know your name. Run these lines, with your own name and the email address on your GitHub account (the third line makes sure new repositories start on a branch called <code class="inline">main</code>, matching the commands ahead):</p>
     <div class="codeblock"><pre>git config --global user.name "Your Name"
-git config --global user.email "you@example.com"</pre><button class="copy-btn">Copy</button></div>
-    <p>Skip this and git will invent something from your computer&rsquo;s hostname, and every entry you write will be signed by a stranger. Two lines now saves untangling it later. The <code class="inline">--global</code> means you are setting it once for every project on this machine, not just this one.</p>
+git config --global user.email "you@example.com"
+git config --global init.defaultBranch main</pre><button class="copy-btn">Copy</button></div>
+    <p>Skip the first two and git will invent something from your computer&rsquo;s hostname, and every entry you write will be signed by a stranger. Setting these now saves untangling it later. The <code class="inline">--global</code> means you are setting them once for every project on this machine, not just this one.</p>
 
     <div class="callout">
       <div class="callout-label">Optional: guardrails for the next two weeks</div>
